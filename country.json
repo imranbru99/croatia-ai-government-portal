@@ -1,0 +1,991 @@
+{
+  "name": "Croatia",
+  "slug": "croatia",
+  "iso2": "HR",
+  "accent": "#171796",
+  "capital": "Zagreb",
+  "officialName": "Republika Hrvatska",
+  "tagline": "Zagreb and the županije, through the third Plenković government.",
+  "population": "About 3.8 million",
+  "departmentsOnline": 17,
+  "languages": [
+    "Croatian"
+  ],
+  "heroVariant": "split",
+  "valueProps": [
+    "Health, education and the sea ministry are the Croatian desks, not a shared template.",
+    "Županija, city or municipality, and settlement.",
+    "e-Građani and HZZO are named where residents already use them."
+  ],
+  "priorityServices": [
+    "financije",
+    "obrana",
+    "unutarnji",
+    "zdravstvo",
+    "obrazovanje",
+    "rad"
+  ],
+  "nationalFocus": "Use the third Plenković portfolios, including veterans, demography and the sea ministry.",
+  "geo": {
+    "levels": [
+      "Županija",
+      "Grad ili općina",
+      "Naselje"
+    ],
+    "regions": [
+      {
+        "name": "Grad Zagreb",
+        "districts": [
+          {
+            "name": "Zagreb",
+            "areas": [
+              "Donji grad",
+              "Gornji grad",
+              "Trešnjevka",
+              "Dubrava"
+            ]
+          },
+          {
+            "name": "Sesvete",
+            "areas": [
+              "Sesvete",
+              "Kašina"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Splitsko-dalmatinska",
+        "districts": [
+          {
+            "name": "Split",
+            "areas": [
+              "Grad",
+              "Bačvice",
+              "Spinut"
+            ]
+          },
+          {
+            "name": "Hvar",
+            "areas": [
+              "Hvar",
+              "Stari Grad",
+              "Jelsa"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Primorsko-goranska",
+        "districts": [
+          {
+            "name": "Rijeka",
+            "areas": [
+              "Centar",
+              "Trsat",
+              "Pećine"
+            ]
+          },
+          {
+            "name": "Opatija",
+            "areas": [
+              "Opatija",
+              "Ičići"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Istarska",
+        "districts": [
+          {
+            "name": "Pula",
+            "areas": [
+              "Grad",
+              "Veruda"
+            ]
+          },
+          {
+            "name": "Poreč",
+            "areas": [
+              "Poreč",
+              "Novigrad"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Osječko-baranjska",
+        "districts": [
+          {
+            "name": "Osijek",
+            "areas": [
+              "Gornji grad",
+              "Retfala",
+              "Tvrđa"
+            ]
+          },
+          {
+            "name": "Beli Manastir",
+            "areas": [
+              "Beli Manastir",
+              "Darda"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Zagrebačka",
+        "districts": [
+          {
+            "name": "Velika Gorica",
+            "areas": [
+              "Velika Gorica",
+              "Pleso"
+            ]
+          },
+          {
+            "name": "Samobor",
+            "areas": [
+              "Samobor",
+              "Sveta Nedelja"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Parliamentary republic. The president is head of state and the prime minister, confirmed by the Sabor, leads the government.",
+  "executive": "President Zoran Milanović is head of state and Prime Minister Andrej Plenković leads the third Plenković government. Verified 2 December 2026 against the English Wikipedia list of current heads of state and government (last edited 30 November 2026) and the cabinet page cited below.",
+  "repoDescription": "Croatia desk for the third Plenković government: HZZO health files, the education and youth ministry, e-Građani, veterans and the sea, transport and infrastructure ministry, across the županije.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Cabinet_of_Andrej_Plenkovi%C4%87_III",
+    "https://vlada.gov.hr/"
+  ],
+  "ministries": [
+    {
+      "slug": "financije",
+      "name": "Ministarstvo financija (Ministry of Finance)",
+      "description": "Ministarstvo financija (Ministry of Finance) is the desk residents of Republika Hrvatska use for Obrazac JOPPD, Prijava poreza na dohodak, and Potvrda o nepostojanju duga. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Banknote",
+      "services": [
+        {
+          "name": "Obrazac JOPPD",
+          "description": "Obrazac JOPPD is a live service of Ministarstvo financija (Ministry of Finance). The counter in Republika Hrvatska records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Prijava poreza na dohodak",
+          "description": "Prijava poreza na dohodak is a live service of Ministarstvo financija (Ministry of Finance). The counter in Republika Hrvatska records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Potvrda o nepostojanju duga",
+          "description": "Potvrda o nepostojanju duga is a live service of Ministarstvo financija (Ministry of Finance). The counter in Republika Hrvatska records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Obrazac JOPPD file was sent back because the name on the form does not match the civil register used by Ministarstvo financija (Ministry of Finance).",
+        "The receipt for Prijava poreza na dohodak is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Potvrda o nepostojanju duga without travelling twice."
+      ],
+      "documentTips": [
+        "For Obrazac JOPPD, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Prijava poreza na dohodak, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Obrazac JOPPD",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministarstvo financija (Ministry of Finance). Ask whether Obrazac JOPPD is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Obrazac JOPPD with the name and date already held for Prijava poreza na dohodak."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Potvrda o nepostojanju duga."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "obrana",
+      "name": "Ministarstvo obrane (Ministry of Defence)",
+      "description": "Ministarstvo obrane (Ministry of Defence) is the desk residents of Republika Hrvatska use for Poziv na služenje, Status hrvatskog branitelja u evidenciji MORH-a, and Zahtjev dragovoljca. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Shield",
+      "services": [
+        {
+          "name": "Poziv na služenje",
+          "description": "Poziv na služenje is a live service of Ministarstvo obrane (Ministry of Defence). The counter in Republika Hrvatska records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Status hrvatskog branitelja u evidenciji MORH-a",
+          "description": "Status hrvatskog branitelja u evidenciji MORH-a is a live service of Ministarstvo obrane (Ministry of Defence). The counter in Republika Hrvatska records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Zahtjev dragovoljca",
+          "description": "Zahtjev dragovoljca is a live service of Ministarstvo obrane (Ministry of Defence). The counter in Republika Hrvatska records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Poziv na služenje file was sent back because the name on the form does not match the civil register used by Ministarstvo obrane (Ministry of Defence).",
+        "The receipt for Status hrvatskog branitelja u evidenciji MORH-a is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Zahtjev dragovoljca without travelling twice."
+      ],
+      "documentTips": [
+        "For Poziv na služenje, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Status hrvatskog branitelja u evidenciji MORH-a, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Poziv na služenje",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministarstvo obrane (Ministry of Defence). Ask whether Poziv na služenje is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Poziv na služenje with the name and date already held for Status hrvatskog branitelja u evidenciji MORH-a."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Zahtjev dragovoljca."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "unutarnji",
+      "name": "Ministarstvo unutarnjih poslova (Interior)",
+      "description": "Ministarstvo unutarnjih poslova (Interior) is the desk residents of Republika Hrvatska use for Osobna iskaznica, Putovnica, and Prijava prebivališta. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Shield",
+      "services": [
+        {
+          "name": "Osobna iskaznica",
+          "description": "Osobna iskaznica is a live service of Ministarstvo unutarnjih poslova (Interior). The counter in Republika Hrvatska records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Putovnica",
+          "description": "Putovnica is a live service of Ministarstvo unutarnjih poslova (Interior). The counter in Republika Hrvatska records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Prijava prebivališta",
+          "description": "Prijava prebivališta is a live service of Ministarstvo unutarnjih poslova (Interior). The counter in Republika Hrvatska records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Osobna iskaznica file was sent back because the name on the form does not match the civil register used by Ministarstvo unutarnjih poslova (Interior).",
+        "The receipt for Putovnica is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Prijava prebivališta without travelling twice."
+      ],
+      "documentTips": [
+        "For Osobna iskaznica, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Putovnica, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Osobna iskaznica",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministarstvo unutarnjih poslova (Interior). Ask whether Osobna iskaznica is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Osobna iskaznica with the name and date already held for Putovnica."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Prijava prebivališta."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "zdravstvo",
+      "name": "Ministarstvo zdravstva (Health)",
+      "description": "Ministarstvo zdravstva (Health) is the desk residents of Republika Hrvatska use for Iskaznica HZZO, Uputnica za bolničku skrb, and Cijepljenje u primarnoj zaštiti. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "HeartPulse",
+      "role": "health",
+      "services": [
+        {
+          "name": "Iskaznica HZZO",
+          "description": "Iskaznica HZZO is a live service of Ministarstvo zdravstva (Health). The counter in Republika Hrvatska records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Uputnica za bolničku skrb",
+          "description": "Uputnica za bolničku skrb is a live service of Ministarstvo zdravstva (Health). The counter in Republika Hrvatska records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Cijepljenje u primarnoj zaštiti",
+          "description": "Cijepljenje u primarnoj zaštiti is a live service of Ministarstvo zdravstva (Health). The counter in Republika Hrvatska records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Iskaznica HZZO file was sent back because the name on the form does not match the civil register used by Ministarstvo zdravstva (Health).",
+        "The receipt for Uputnica za bolničku skrb is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Cijepljenje u primarnoj zaštiti without travelling twice."
+      ],
+      "documentTips": [
+        "For Iskaznica HZZO, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Uputnica za bolničku skrb, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Iskaznica HZZO",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministarstvo zdravstva (Health). Ask whether Iskaznica HZZO is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Iskaznica HZZO with the name and date already held for Uputnica za bolničku skrb."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Cijepljenje u primarnoj zaštiti."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "obrazovanje",
+      "name": "Ministarstvo znanosti, obrazovanja i mladih (Science, Education and Youth)",
+      "description": "Ministarstvo znanosti, obrazovanja i mladih (Science, Education and Youth) is the desk residents of Republika Hrvatska use for Upis u osnovnu školu, Državna matura, and Stipendija za učenike. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "GraduationCap",
+      "role": "education",
+      "services": [
+        {
+          "name": "Upis u osnovnu školu",
+          "description": "Upis u osnovnu školu is a live service of Ministarstvo znanosti, obrazovanja i mladih (Science, Education and Youth). The counter in Republika Hrvatska records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Državna matura",
+          "description": "Državna matura is a live service of Ministarstvo znanosti, obrazovanja i mladih (Science, Education and Youth). The counter in Republika Hrvatska records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Stipendija za učenike",
+          "description": "Stipendija za učenike is a live service of Ministarstvo znanosti, obrazovanja i mladih (Science, Education and Youth). The counter in Republika Hrvatska records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Upis u osnovnu školu file was sent back because the name on the form does not match the civil register used by Ministarstvo znanosti, obrazovanja i mladih (Science, Education and Youth).",
+        "The receipt for Državna matura is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Stipendija za učenike without travelling twice."
+      ],
+      "documentTips": [
+        "For Upis u osnovnu školu, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Državna matura, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Upis u osnovnu školu",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministarstvo znanosti, obrazovanja i mladih (Science, Education and Youth). Ask whether Upis u osnovnu školu is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Upis u osnovnu školu with the name and date already held for Državna matura."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Stipendija za učenike."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "rad",
+      "name": "Ministarstvo rada, mirovinskoga sustava, obitelji i socijalne politike (Labour, Pensions, Family and Social Policy)",
+      "description": "Ministarstvo rada, mirovinskoga sustava, obitelji i socijalne politike (Labour, Pensions, Family and Social Policy) is the desk residents of Republika Hrvatska use for Prijava na HZMO mirovinu, Rodiljna potpora, and Zapisnik inspekcije rada. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "HandHeart",
+      "services": [
+        {
+          "name": "Prijava na HZMO mirovinu",
+          "description": "Prijava na HZMO mirovinu is a live service of Ministarstvo rada, mirovinskoga sustava, obitelji i socijalne politike (Labour, Pensions, Family and Social Policy). The counter in Republika Hrvatska records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Rodiljna potpora",
+          "description": "Rodiljna potpora is a live service of Ministarstvo rada, mirovinskoga sustava, obitelji i socijalne politike (Labour, Pensions, Family and Social Policy). The counter in Republika Hrvatska records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Zapisnik inspekcije rada",
+          "description": "Zapisnik inspekcije rada is a live service of Ministarstvo rada, mirovinskoga sustava, obitelji i socijalne politike (Labour, Pensions, Family and Social Policy). The counter in Republika Hrvatska records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Prijava na HZMO mirovinu file was sent back because the name on the form does not match the civil register used by Ministarstvo rada, mirovinskoga sustava, obitelji i socijalne politike (Labour, Pensions, Family and Social Policy).",
+        "The receipt for Rodiljna potpora is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Zapisnik inspekcije rada without travelling twice."
+      ],
+      "documentTips": [
+        "For Prijava na HZMO mirovinu, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Rodiljna potpora, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Prijava na HZMO mirovinu",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministarstvo rada, mirovinskoga sustava, obitelji i socijalne politike (Labour, Pensions, Family and Social Policy). Ask whether Prijava na HZMO mirovinu is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Prijava na HZMO mirovinu with the name and date already held for Rodiljna potpora."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Zapisnik inspekcije rada."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "gospodarstvo",
+      "name": "Ministarstvo gospodarstva (Economy)",
+      "description": "Ministarstvo gospodarstva (Economy) is the desk residents of Republika Hrvatska use for Upis obrta, Poticaj za investiciju, and Evidencija trgovačkog društva. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Factory",
+      "services": [
+        {
+          "name": "Upis obrta",
+          "description": "Upis obrta is a live service of Ministarstvo gospodarstva (Economy). The counter in Republika Hrvatska records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Poticaj za investiciju",
+          "description": "Poticaj za investiciju is a live service of Ministarstvo gospodarstva (Economy). The counter in Republika Hrvatska records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Evidencija trgovačkog društva",
+          "description": "Evidencija trgovačkog društva is a live service of Ministarstvo gospodarstva (Economy). The counter in Republika Hrvatska records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Upis obrta file was sent back because the name on the form does not match the civil register used by Ministarstvo gospodarstva (Economy).",
+        "The receipt for Poticaj za investiciju is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Evidencija trgovačkog društva without travelling twice."
+      ],
+      "documentTips": [
+        "For Upis obrta, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Poticaj za investiciju, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Upis obrta",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministarstvo gospodarstva (Economy). Ask whether Upis obrta is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Upis obrta with the name and date already held for Poticaj za investiciju."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Evidencija trgovačkog društva."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "poljoprivreda",
+      "name": "Ministarstvo poljoprivrede, šumarstva i ribarstva (Agriculture, Forestry and Fisheries)",
+      "description": "Ministarstvo poljoprivrede, šumarstva i ribarstva (Agriculture, Forestry and Fisheries) is the desk residents of Republika Hrvatska use for Potpora izravnog plaćanja, Ovlaštenje za ribolov, and Dozvola za sječu. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Fish",
+      "services": [
+        {
+          "name": "Potpora izravnog plaćanja",
+          "description": "Potpora izravnog plaćanja is a live service of Ministarstvo poljoprivrede, šumarstva i ribarstva (Agriculture, Forestry and Fisheries). The counter in Republika Hrvatska records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Ovlaštenje za ribolov",
+          "description": "Ovlaštenje za ribolov is a live service of Ministarstvo poljoprivrede, šumarstva i ribarstva (Agriculture, Forestry and Fisheries). The counter in Republika Hrvatska records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Dozvola za sječu",
+          "description": "Dozvola za sječu is a live service of Ministarstvo poljoprivrede, šumarstva i ribarstva (Agriculture, Forestry and Fisheries). The counter in Republika Hrvatska records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Potpora izravnog plaćanja file was sent back because the name on the form does not match the civil register used by Ministarstvo poljoprivrede, šumarstva i ribarstva (Agriculture, Forestry and Fisheries).",
+        "The receipt for Ovlaštenje za ribolov is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Dozvola za sječu without travelling twice."
+      ],
+      "documentTips": [
+        "For Potpora izravnog plaćanja, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Ovlaštenje za ribolov, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Potpora izravnog plaćanja",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministarstvo poljoprivrede, šumarstva i ribarstva (Agriculture, Forestry and Fisheries). Ask whether Potpora izravnog plaćanja is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Potpora izravnog plaćanja with the name and date already held for Ovlaštenje za ribolov."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Dozvola za sječu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "more",
+      "name": "Ministarstvo mora, prometa i infrastrukture (Sea, Transport and Infrastructure)",
+      "description": "Ministarstvo mora, prometa i infrastrukture (Sea, Transport and Infrastructure) is the desk residents of Republika Hrvatska use for Registracija plovila, Vozačka dozvola, and Koncesija lučke usluge. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Ship",
+      "services": [
+        {
+          "name": "Registracija plovila",
+          "description": "Registracija plovila is a live service of Ministarstvo mora, prometa i infrastrukture (Sea, Transport and Infrastructure). The counter in Republika Hrvatska records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Vozačka dozvola",
+          "description": "Vozačka dozvola is a live service of Ministarstvo mora, prometa i infrastrukture (Sea, Transport and Infrastructure). The counter in Republika Hrvatska records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Koncesija lučke usluge",
+          "description": "Koncesija lučke usluge is a live service of Ministarstvo mora, prometa i infrastrukture (Sea, Transport and Infrastructure). The counter in Republika Hrvatska records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Registracija plovila file was sent back because the name on the form does not match the civil register used by Ministarstvo mora, prometa i infrastrukture (Sea, Transport and Infrastructure).",
+        "The receipt for Vozačka dozvola is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Koncesija lučke usluge without travelling twice."
+      ],
+      "documentTips": [
+        "For Registracija plovila, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Vozačka dozvola, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Registracija plovila",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministarstvo mora, prometa i infrastrukture (Sea, Transport and Infrastructure). Ask whether Registracija plovila is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Registracija plovila with the name and date already held for Vozačka dozvola."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Koncesija lučke usluge."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "pravosude",
+      "name": "Ministarstvo pravosuđa, uprave i digitalne transformacije (Justice, Administration and Digital Transformation)",
+      "description": "Ministarstvo pravosuđa, uprave i digitalne transformacije (Justice, Administration and Digital Transformation) is the desk residents of Republika Hrvatska use for Uvjerenje o nekažnjavanju, e-Građani vjerodajnica, and Zemljišnoknjižni izvadak. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Scale",
+      "services": [
+        {
+          "name": "Uvjerenje o nekažnjavanju",
+          "description": "Uvjerenje o nekažnjavanju is a live service of Ministarstvo pravosuđa, uprave i digitalne transformacije (Justice, Administration and Digital Transformation). The counter in Republika Hrvatska records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "e-Građani vjerodajnica",
+          "description": "e-Građani vjerodajnica is a live service of Ministarstvo pravosuđa, uprave i digitalne transformacije (Justice, Administration and Digital Transformation). The counter in Republika Hrvatska records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Zemljišnoknjižni izvadak",
+          "description": "Zemljišnoknjižni izvadak is a live service of Ministarstvo pravosuđa, uprave i digitalne transformacije (Justice, Administration and Digital Transformation). The counter in Republika Hrvatska records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Uvjerenje o nekažnjavanju file was sent back because the name on the form does not match the civil register used by Ministarstvo pravosuđa, uprave i digitalne transformacije (Justice, Administration and Digital Transformation).",
+        "The receipt for e-Građani vjerodajnica is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Zemljišnoknjižni izvadak without travelling twice."
+      ],
+      "documentTips": [
+        "For Uvjerenje o nekažnjavanju, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For e-Građani vjerodajnica, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Uvjerenje o nekažnjavanju",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministarstvo pravosuđa, uprave i digitalne transformacije (Justice, Administration and Digital Transformation). Ask whether Uvjerenje o nekažnjavanju is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Uvjerenje o nekažnjavanju with the name and date already held for e-Građani vjerodajnica."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Zemljišnoknjižni izvadak."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "kultura",
+      "name": "Ministarstvo kulture i medija (Culture and Media)",
+      "description": "Ministarstvo kulture i medija (Culture and Media) is the desk residents of Republika Hrvatska use for Potpora kulturnom programu, Upis u registar medija, and Zaštita kulturnog dobra. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "BookOpen",
+      "services": [
+        {
+          "name": "Potpora kulturnom programu",
+          "description": "Potpora kulturnom programu is a live service of Ministarstvo kulture i medija (Culture and Media). The counter in Republika Hrvatska records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Upis u registar medija",
+          "description": "Upis u registar medija is a live service of Ministarstvo kulture i medija (Culture and Media). The counter in Republika Hrvatska records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Zaštita kulturnog dobra",
+          "description": "Zaštita kulturnog dobra is a live service of Ministarstvo kulture i medija (Culture and Media). The counter in Republika Hrvatska records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Potpora kulturnom programu file was sent back because the name on the form does not match the civil register used by Ministarstvo kulture i medija (Culture and Media).",
+        "The receipt for Upis u registar medija is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Zaštita kulturnog dobra without travelling twice."
+      ],
+      "documentTips": [
+        "For Potpora kulturnom programu, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Upis u registar medija, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Potpora kulturnom programu",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministarstvo kulture i medija (Culture and Media). Ask whether Potpora kulturnom programu is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Potpora kulturnom programu with the name and date already held for Upis u registar medija."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Zaštita kulturnog dobra."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "turizam",
+      "name": "Ministarstvo turizma i sporta (Tourism and Sport)",
+      "description": "Ministarstvo turizma i sporta (Tourism and Sport) is the desk residents of Republika Hrvatska use for Kategorizacija smještaja, Upis sportske udruge, and Turistička pristojba. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Plane",
+      "services": [
+        {
+          "name": "Kategorizacija smještaja",
+          "description": "Kategorizacija smještaja is a live service of Ministarstvo turizma i sporta (Tourism and Sport). The counter in Republika Hrvatska records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Upis sportske udruge",
+          "description": "Upis sportske udruge is a live service of Ministarstvo turizma i sporta (Tourism and Sport). The counter in Republika Hrvatska records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Turistička pristojba",
+          "description": "Turistička pristojba is a live service of Ministarstvo turizma i sporta (Tourism and Sport). The counter in Republika Hrvatska records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Kategorizacija smještaja file was sent back because the name on the form does not match the civil register used by Ministarstvo turizma i sporta (Tourism and Sport).",
+        "The receipt for Upis sportske udruge is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Turistička pristojba without travelling twice."
+      ],
+      "documentTips": [
+        "For Kategorizacija smještaja, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Upis sportske udruge, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Kategorizacija smještaja",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministarstvo turizma i sporta (Tourism and Sport). Ask whether Kategorizacija smještaja is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Kategorizacija smještaja with the name and date already held for Upis sportske udruge."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Turistička pristojba."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "okolis",
+      "name": "Ministarstvo zaštite okoliša i zelene tranzicije (Environment and Green Transition)",
+      "description": "Ministarstvo zaštite okoliša i zelene tranzicije (Environment and Green Transition) is the desk residents of Republika Hrvatska use for Procjena utjecaja na okoliš, Dozvola za gospodarenje otpadom, and Upis u registar emisija. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Trees",
+      "services": [
+        {
+          "name": "Procjena utjecaja na okoliš",
+          "description": "Procjena utjecaja na okoliš is a live service of Ministarstvo zaštite okoliša i zelene tranzicije (Environment and Green Transition). The counter in Republika Hrvatska records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Dozvola za gospodarenje otpadom",
+          "description": "Dozvola za gospodarenje otpadom is a live service of Ministarstvo zaštite okoliša i zelene tranzicije (Environment and Green Transition). The counter in Republika Hrvatska records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Upis u registar emisija",
+          "description": "Upis u registar emisija is a live service of Ministarstvo zaštite okoliša i zelene tranzicije (Environment and Green Transition). The counter in Republika Hrvatska records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Procjena utjecaja na okoliš file was sent back because the name on the form does not match the civil register used by Ministarstvo zaštite okoliša i zelene tranzicije (Environment and Green Transition).",
+        "The receipt for Dozvola za gospodarenje otpadom is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Upis u registar emisija without travelling twice."
+      ],
+      "documentTips": [
+        "For Procjena utjecaja na okoliš, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Dozvola za gospodarenje otpadom, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Procjena utjecaja na okoliš",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministarstvo zaštite okoliša i zelene tranzicije (Environment and Green Transition). Ask whether Procjena utjecaja na okoliš is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Procjena utjecaja na okoliš with the name and date already held for Dozvola za gospodarenje otpadom."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Upis u registar emisija."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "graditeljstvo",
+      "name": "Ministarstvo prostornoga uređenja, graditeljstva i državne imovine (Physical Planning and State Property)",
+      "description": "Ministarstvo prostornoga uređenja, graditeljstva i državne imovine (Physical Planning and State Property) is the desk residents of Republika Hrvatska use for Građevinska dozvola, Lokacijska dozvola, and Zahtjev za zakup državne imovine. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Building2",
+      "services": [
+        {
+          "name": "Građevinska dozvola",
+          "description": "Građevinska dozvola is a live service of Ministarstvo prostornoga uređenja, graditeljstva i državne imovine (Physical Planning and State Property). The counter in Republika Hrvatska records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Lokacijska dozvola",
+          "description": "Lokacijska dozvola is a live service of Ministarstvo prostornoga uređenja, graditeljstva i državne imovine (Physical Planning and State Property). The counter in Republika Hrvatska records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Zahtjev za zakup državne imovine",
+          "description": "Zahtjev za zakup državne imovine is a live service of Ministarstvo prostornoga uređenja, graditeljstva i državne imovine (Physical Planning and State Property). The counter in Republika Hrvatska records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Građevinska dozvola file was sent back because the name on the form does not match the civil register used by Ministarstvo prostornoga uređenja, graditeljstva i državne imovine (Physical Planning and State Property).",
+        "The receipt for Lokacijska dozvola is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Zahtjev za zakup državne imovine without travelling twice."
+      ],
+      "documentTips": [
+        "For Građevinska dozvola, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Lokacijska dozvola, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Građevinska dozvola",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministarstvo prostornoga uređenja, graditeljstva i državne imovine (Physical Planning and State Property). Ask whether Građevinska dozvola is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Građevinska dozvola with the name and date already held for Lokacijska dozvola."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Zahtjev za zakup državne imovine."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "demografija",
+      "name": "Ministarstvo demografije i useljeništva (Demography and Immigration)",
+      "description": "Ministarstvo demografije i useljeništva (Demography and Immigration) is the desk residents of Republika Hrvatska use for Boravišna iskaznica, Status iseljenika, and Demografska potpora. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Users",
+      "services": [
+        {
+          "name": "Boravišna iskaznica",
+          "description": "Boravišna iskaznica is a live service of Ministarstvo demografije i useljeništva (Demography and Immigration). The counter in Republika Hrvatska records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Status iseljenika",
+          "description": "Status iseljenika is a live service of Ministarstvo demografije i useljeništva (Demography and Immigration). The counter in Republika Hrvatska records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Demografska potpora",
+          "description": "Demografska potpora is a live service of Ministarstvo demografije i useljeništva (Demography and Immigration). The counter in Republika Hrvatska records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Boravišna iskaznica file was sent back because the name on the form does not match the civil register used by Ministarstvo demografije i useljeništva (Demography and Immigration).",
+        "The receipt for Status iseljenika is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Demografska potpora without travelling twice."
+      ],
+      "documentTips": [
+        "For Boravišna iskaznica, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Status iseljenika, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Boravišna iskaznica",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministarstvo demografije i useljeništva (Demography and Immigration). Ask whether Boravišna iskaznica is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Boravišna iskaznica with the name and date already held for Status iseljenika."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Demografska potpora."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "regionalni",
+      "name": "Ministarstvo regionalnoga razvoja i fondova Europske unije (Regional Development and EU Funds)",
+      "description": "Ministarstvo regionalnoga razvoja i fondova Europske unije (Regional Development and EU Funds) is the desk residents of Republika Hrvatska use for Prijava na EU fond, Indeks razvijenosti, and Ugovor o dodjeli. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Landmark",
+      "services": [
+        {
+          "name": "Prijava na EU fond",
+          "description": "Prijava na EU fond is a live service of Ministarstvo regionalnoga razvoja i fondova Europske unije (Regional Development and EU Funds). The counter in Republika Hrvatska records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Indeks razvijenosti",
+          "description": "Indeks razvijenosti is a live service of Ministarstvo regionalnoga razvoja i fondova Europske unije (Regional Development and EU Funds). The counter in Republika Hrvatska records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Ugovor o dodjeli",
+          "description": "Ugovor o dodjeli is a live service of Ministarstvo regionalnoga razvoja i fondova Europske unije (Regional Development and EU Funds). The counter in Republika Hrvatska records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Prijava na EU fond file was sent back because the name on the form does not match the civil register used by Ministarstvo regionalnoga razvoja i fondova Europske unije (Regional Development and EU Funds).",
+        "The receipt for Indeks razvijenosti is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Ugovor o dodjeli without travelling twice."
+      ],
+      "documentTips": [
+        "For Prijava na EU fond, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Indeks razvijenosti, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Prijava na EU fond",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministarstvo regionalnoga razvoja i fondova Europske unije (Regional Development and EU Funds). Ask whether Prijava na EU fond is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Prijava na EU fond with the name and date already held for Indeks razvijenosti."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Ugovor o dodjeli."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "branitelji",
+      "name": "Ministarstvo hrvatskih branitelja (Croatian Veterans)",
+      "description": "Ministarstvo hrvatskih branitelja (Croatian Veterans) is the desk residents of Republika Hrvatska use for Status branitelja, Obiteljska invalidnina, and Stambeno zbrinjavanje branitelja. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Shield",
+      "services": [
+        {
+          "name": "Status branitelja",
+          "description": "Status branitelja is a live service of Ministarstvo hrvatskih branitelja (Croatian Veterans). The counter in Republika Hrvatska records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Obiteljska invalidnina",
+          "description": "Obiteljska invalidnina is a live service of Ministarstvo hrvatskih branitelja (Croatian Veterans). The counter in Republika Hrvatska records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Stambeno zbrinjavanje branitelja",
+          "description": "Stambeno zbrinjavanje branitelja is a live service of Ministarstvo hrvatskih branitelja (Croatian Veterans). The counter in Republika Hrvatska records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Status branitelja file was sent back because the name on the form does not match the civil register used by Ministarstvo hrvatskih branitelja (Croatian Veterans).",
+        "The receipt for Obiteljska invalidnina is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Stambeno zbrinjavanje branitelja without travelling twice."
+      ],
+      "documentTips": [
+        "For Status branitelja, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Obiteljska invalidnina, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Status branitelja",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministarstvo hrvatskih branitelja (Croatian Veterans). Ask whether Status branitelja is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Status branitelja with the name and date already held for Obiteljska invalidnina."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Stambeno zbrinjavanje branitelja."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
